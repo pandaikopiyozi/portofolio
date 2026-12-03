@@ -1,6 +1,6 @@
-# 🚀 UKM IT TECHNOVERSE - Website Resmi Komunitas Mahasiswa Pemula
+# 🚀 Website Portofolio pribadi - [Piyozi Pandaiko]
 
-Website resmi untuk Unit Kegiatan Mahasiswa (UKM) bidang Teknologi Informasi (**UKM IT TECHNOVERSE**) yang dirancang khusus untuk mahasiswa pemula. Dibuat murni menggunakan **HTML5, CSS3, dan Modern JavaScript (Vanilla JS)** tanpa dependensi framework rumit, sehingga sangat mudah dipelajari, dimodifikasi, dan dikembangkan lebih lanjut.
+Website Portofolio pribadi yang dirancang untuk menampilkan profil, keahlian, serta kumpulan proyek yang telah saya kerjakan. Dibangun secara murni menggunakan **HTML5, CSS3, dan Modern JavaScript (Vanilla JS)** tanpa dependensi framework rumit, sehingga sangat mudah dipelajari, dimodifikasi, dan dikembangkan lebih lanjut.
 
 ---
 
